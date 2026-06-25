@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DTV Visa Application Checklist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans Thai', 'Noto Sans SC', sans-serif;
+            background-color: #f3f4f6;
+        }
+        @media print {
+            body { background-color: white; }
+            .no-print { display: none !important; }
+            .print-shadow-none { box-shadow: none !important; border: 1px solid #e5e7eb; }
+        }
+        /* Custom checkbox styles */
+        .checklist-checkbox {
+            appearance: none;
+            background-color: #fff;
+            margin: 0;
+            font: inherit;
+            color: currentColor;
+            width: 1.5rem;
+            height: 1.5rem;
+            border: 2px solid #cbd5e1;
+            border-radius: 0.35rem;
+            display: grid;
+            place-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            margin-top: 0.25rem;
+        }
+        .checklist-checkbox::before {
+            content: "";
+            width: 0.8rem;
+            height: 0.8rem;
+            clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+            transform: scale(0);
+            transform-origin: bottom left;
+            transition: 120ms transform ease-in-out;
+            background-color: white;
+        }
+        .checklist-checkbox:checked {
+            background-color: #3b82f6;
+            border-color: #3b82f6;
+        }
+        .checklist-checkbox:checked::before {
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header Section -->
+        <div class="bg-white rounded-t-2xl shadow-sm p-6 sm:p-10 border-b-4 border-blue-600 print-shadow-none relative">
+            <button onclick="window.print()" class="no-print absolute top-6 right-6 bg-blue-50 text-blue-600 hover:bg-blue-100 px-4 py-2 rounded-lg font-medium transition flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                </svg>
+                Print / Save PDF
+            </button>
+            <div class="text-center mt-4">
+                <h1 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">รายการเอกสารประกอบการขอวีซ่า DTV</h1>
+                <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-2">DTV Visa Application Checklist</h2>
+                <h3 class="text-lg font-medium text-gray-600">DTV 签证申请材料清单</h3>
+                <p class="mt-4 text-sm text-gray-500 max-w-2xl mx-auto">
+                    โปรดเตรียมเอกสารดังต่อไปนี้ให้ครบถ้วนเพื่อความรวดเร็วในการดำเนินการ / Please prepare the following documents to expedite your application process. / 请备齐以下材料以加快您的申请进度。
+                </p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-b-2xl shadow-sm p-6 sm:p-10 print-shadow-none space-y-8">
+            
+            <!-- Section 1 -->
+            <section>
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="bg-blue-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0">1</div>
+                    <h3 class="text-xl font-bold text-gray-900">
+                        เอกสารหลักที่จำเป็น <span class="text-blue-600 font-medium text-sm ml-2">| Basic Required Documents | 基础必备资料</span>
+                    </h3>
+                </div>
+                
+                <div class="space-y-4">
+                    <!-- Item 1.1 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 border border-gray-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>ไฟล์สแกนหนังสือเดินทาง (พาสปอร์ต) ทุกหน้า <span class="text-sm font-normal text-gray-500">(ตั้งแต่หน้าปกถึงปกหลัง)</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>Full scanned copy of Passport <span class="text-sm text-gray-500">(all pages, from front to back cover).</span></p>
+                            <p class="text-gray-600 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>护照全本扫描件 <span class="text-sm text-gray-500">（包含封面及封底的所有页面）。</span></p>
+                        </div>
+                    </label>
+
+                    <!-- Item 1.2 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 border border-gray-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>รูปถ่ายติดบัตร <span class="text-sm font-normal text-gray-500">(ไฟล์อิเล็กทรอนิกส์ พื้นหลังสีขาว)</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>Photograph <span class="text-sm text-gray-500">(Digital ID photo with a white background).</span></p>
+                            <p class="text-gray-600 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>照片 <span class="text-sm text-gray-500">（白底电子版证件照）。</span></p>
+                        </div>
+                    </label>
+
+                    <!-- Item 1.3 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 border border-gray-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>บัตรประชาชน <span class="text-sm font-normal text-gray-500">(ไฟล์สแกนสี ทั้งด้านหน้าและด้านหลัง)</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>National ID Card <span class="text-sm text-gray-500">(Color scanned copy of both front and back).</span></p>
+                            <p class="text-gray-600 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>身份证 <span class="text-sm text-gray-500">（正反面彩色扫描件）。</span></p>
+                        </div>
+                    </label>
+
+                    <!-- Item 1.4 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 border border-gray-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>ประวัติการเดินทางเข้า-ออกประเทศ ย้อนหลัง 1 ปี <span class="text-sm font-normal text-gray-500">(สามารถส่งออกข้อมูลจากมินิโปรแกรม WeChat "12367")</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>Travel History <span class="text-sm text-gray-500">(Immigration records for the past 1 year. Can be exported via WeChat Mini Program "12367" or official equivalent).</span></p>
+                            <p class="text-gray-600 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>近1年出入境记录 <span class="text-sm text-gray-500">（可通过微信小程序“12367”导出）。</span></p>
+                        </div>
+                    </label>
+
+                    <!-- Item 1.5 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl bg-blue-50/50 hover:bg-blue-50 border border-blue-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>รายการเดินบัญชีธนาคาร (Bank Statement) ย้อนหลัง 3-6 เดือน <span class="text-sm font-normal text-gray-600">(ต้องมียอดเงินคงเหลือ 120,000 หยวนขึ้นไป หรือเทียบเท่า 500,000 บาท ตามเกณฑ์ DTV)</span></p>
+                            <p class="text-gray-800 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>Bank Statement for the past 3-6 months <span class="text-sm text-gray-600">(Must show a minimum ending balance of 120,000 RMB, equivalent to 500,000 THB to meet DTV requirements).</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>银行流水：近3-6个月账单 <span class="text-sm text-gray-600">（余额需达到12万元人民币以上，即等值50万泰铢，以符合DTV签证要求）。</span></p>
+                        </div>
+                    </label>
+
+                    <!-- Item 1.6 -->
+                    <label class="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 border border-gray-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <div class="space-y-1">
+                            <p class="font-semibold text-gray-900"><span class="text-blue-700 font-bold mr-1">TH:</span>ใบอนุญาตประกอบธุรกิจของประเทศจีนหรือประเทศอื่น <span class="text-sm font-normal text-gray-500">(หากมี / ถ้าไม่มีไม่เป็นไร)</span></p>
+                            <p class="text-gray-700 text-sm"><span class="text-indigo-600 font-bold mr-1">EN:</span>Business License from China or other countries <span class="text-sm text-gray-500">(Optional, if applicable).</span></p>
+                            <p class="text-gray-600 text-sm"><span class="text-red-600 font-bold mr-1">ZH:</span>中国或其他国家营业执照 <span class="text-sm text-gray-500">（可选，没有也可以不提供）。</span></p>
+                        </div>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section>
+                <div class="flex items-center gap-3 mb-4 mt-8">
+                    <div class="bg-purple-600 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0">2</div>
+                    <h3 class="text-xl font-bold text-gray-900">
+                        เอกสารเพิ่มเติม <span class="text-purple-600 font-medium text-sm ml-2">| Supporting Documents (Optional) | 辅助资料（可选）</span>
+                    </h3>
+                </div>
+                <p class="text-sm text-gray-500 mb-4 pl-11">หากมีเอกสารเหล่านี้โปรดแนบมาด้วย เพื่อเพิ่มความน่าเชื่อถือ หากไม่มีไม่จำเป็นต้องส่ง / Provide if available. / 有就提供，没有可不提供。</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pl-11">
+                    <label class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 border border-gray-100 cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-700">สัญญาจ้างงาน <br><span class="text-xs text-gray-500">Employment contract / 劳动合同</span></span>
+                    </label>
+                    <label class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 border border-gray-100 cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-700">ประวัติประกันสังคมย้อนหลัง 1 ปี <br><span class="text-xs text-gray-500">Social security records (1 yr) / 近1年社保记录</span></span>
+                    </label>
+                    <label class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 border border-gray-100 cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-700">สลิปเงินเดือน / หลักฐานรายได้ <br><span class="text-xs text-gray-500">Salary slips / 工资单</span></span>
+                    </label>
+                    <label class="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 border border-gray-100 cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-700">รูปถ่ายสภาพแวดล้อมที่ทำงาน <br><span class="text-xs text-gray-500">Photos of working environment / 办公环境照片</span></span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Section 3 -->
+            <section>
+                <div class="flex items-center gap-3 mb-4 mt-8">
+                    <div class="bg-amber-500 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0">3</div>
+                    <h3 class="text-xl font-bold text-gray-900">
+                        เอกสารเมื่ออยู่ประเทศที่สาม <span class="text-amber-600 font-medium text-sm ml-2">| Third Country Applicants | 入境其他国家后提供</span>
+                    </h3>
+                </div>
+                <p class="text-sm text-gray-500 mb-4 pl-11">เฉพาะกรณีที่ท่านกำลังพำนักหรือยื่นขอวีซ่าจากประเทศอื่นที่ไม่ใช่ประเทศบ้านเกิด / Only required if you are applying from a country other than your home country. / 仅适用于在第三国递交申请的申请人。</p>
+
+                <div class="space-y-3 pl-11">
+                    <label class="flex items-center gap-4 p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-800 font-medium">รูปถ่ายหน้าวีซ่าของประเทศที่พำนักอยู่ <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">Photo of current visa page</span> <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">所在国签证页拍照</span></span>
+                    </label>
+                    <label class="flex items-center gap-4 p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-800 font-medium">ใบจองโรงแรม (ที่พักอาศัย) <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">Hotel booking / accommodation</span> <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">酒店订单</span></span>
+                    </label>
+                    <label class="flex items-center gap-4 p-3 rounded-xl hover:bg-amber-50 border border-transparent hover:border-amber-100 transition cursor-pointer">
+                        <input type="checkbox" class="checklist-checkbox shrink-0">
+                        <span class="text-sm text-gray-800 font-medium">ใบจองตั๋วเครื่องบิน <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">Flight itinerary</span> <span class="font-normal text-gray-500 mx-1">|</span> <span class="font-normal text-gray-600">机票订单</span></span>
+                    </label>
+                </div>
+            </section>
+
+            <hr class="border-gray-200 my-8">
+
+            <!-- Section 4 -->
+            <section class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="bg-gray-800 text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0">4</div>
+                    <h3 class="text-xl font-bold text-gray-900">
+                        ข้อมูลที่ต้องกรอก <span class="text-gray-600 font-medium text-sm ml-2">| Required Information | 需要填写的信息</span>
+                    </h3>
+                </div>
+                
+                <div class="space-y-5">
+                    <div class="bg-white p-4 rounded-lg border border-gray-200">
+                        <label class="block text-sm font-semibold text-gray-900 mb-1">1. รายละเอียดลักษณะงานส่วนบุคคล หรือสายงานที่เชี่ยวชาญ</label>
+                        <p class="text-xs text-gray-500 mb-2">Personal job description (or field of expertise) / 个人职业描述（或熟悉的工作领域）:</p>
+                        <input type="text" class="w-full border-b border-gray-300 focus:border-blue-500 outline-none py-1 bg-transparent no-print placeholder-gray-300" placeholder="พิมพ์ข้อความที่นี่ / Type here...">
+                        <div class="hidden print:block border-b border-gray-400 h-6"></div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div class="bg-white p-4 rounded-lg border border-gray-200">
+                            <label class="block text-sm font-semibold text-gray-900 mb-1">2. เบอร์โทรศัพท์มือถือ (ประเทศต้นทาง)</label>
+                            <p class="text-xs text-gray-500 mb-2">Home country mobile number / 国内手机号:</p>
+                            <input type="text" class="w-full border-b border-gray-300 focus:border-blue-500 outline-none py-1 bg-transparent no-print placeholder-gray-300" placeholder="พิมพ์ข้อความที่นี่ / Type here...">
+                            <div class="hidden print:block border-b border-gray-400 h-6"></div>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg border border-gray-200">
+                            <label class="block text-sm font-semibold text-gray-900 mb-1">3. อีเมลที่ใช้งานประจำ</label>
+                            <p class="text-xs text-gray-500 mb-2">Frequently used email address / 常用邮箱:</p>
+                            <input type="email" class="w-full border-b border-gray-300 focus:border-blue-500 outline-none py-1 bg-transparent no-print placeholder-gray-300" placeholder="พิมพ์ข้อความที่นี่ / Type here...">
+                            <div class="hidden print:block border-b border-gray-400 h-6"></div>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg border border-gray-200">
+                            <label class="block text-sm font-semibold text-gray-900 mb-1">4. เบอร์โทรศัพท์บริษัท</label>
+                            <p class="text-xs text-gray-500 mb-2">Company phone number / 公司电话:</p>
+                            <input type="text" class="w-full border-b border-gray-300 focus:border-blue-500 outline-none py-1 bg-transparent no-print placeholder-gray-300" placeholder="พิมพ์ข้อความที่นี่ / Type here...">
+                            <div class="hidden print:block border-b border-gray-400 h-6"></div>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-lg border border-gray-200">
+                            <label class="block text-sm font-semibold text-gray-900 mb-1">5. สถานภาพการสมรส</label>
+                            <p class="text-xs text-gray-500 mb-2">Marital status / 婚姻状态:</p>
+                            <input type="text" class="w-full border-b border-gray-300 focus:border-blue-500 outline-none py-1 bg-transparent no-print placeholder-gray-300" placeholder="โสด, สมรส ฯลฯ / Single, Married, etc.">
+                            <div class="hidden print:block border-b border-gray-400 h-6"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
